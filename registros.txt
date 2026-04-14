@@ -1,0 +1,12 @@
+Caldera Norte
+185
+Caldera Sur
+236
+Caldera Este
+199
+Caldera Oeste
+245
+Caldera Auxiliar 1
+178
+Caldera Auxiliar 2
+221
